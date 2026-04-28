@@ -1,0 +1,49 @@
+{
+  "orders": [
+    {
+      "id": "ORD-001",
+      "customer": "John Doe",
+      "status": "Delivered",
+      "total": 179.98,
+      "date": "2024-04-25",
+      "items": ["BPC-157 x2"]
+    },
+    {
+      "id": "ORD-002",
+      "customer": "Sarah Smith",
+      "status": "Processing",
+      "total": 75.00,
+      "date": "2024-04-26",
+      "items": ["TB-500 x1"]
+    },
+    {
+      "id": "ORD-003",
+      "customer": "Michael Chen",
+      "status": "Shipped",
+      "total": 125.00,
+      "date": "2024-04-27",
+      "items": ["Ipamorelin x1", "CJC-1295 x1"]
+    }
+  ],
+  "analytics": {
+    "revenue": [
+      { "month": "Jan", "sales": 4500 },
+      { "month": "Feb", "sales": 5200 },
+      { "month": "Mar", "sales": 4800 },
+      { "month": "Apr", "sales": 6100 }
+    ],
+    "inventory": [
+      { "name": "BPC-157", "level": 145 },
+      { "name": "TB-500", "level": 82 },
+      { "name": "Ipamorelin", "level": 210 },
+      { "name": "CJC-1295", "level": 115 }
+    ]
+  },
+  "users": {
+    "admin": {
+      "name": "Admin User",
+      "email": "admin@avada.biotech",
+      "role": "Superadmin"
+    }
+  }
+}
